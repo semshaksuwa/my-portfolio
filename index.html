@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #000000, #070707, #0a0a0a);
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* HEADER */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 10%;
+      position: sticky;
+      top: 0;
+      background: rgba(0,0,0,0.6);
+      backdrop-filter: blur(10px);
+      z-index: 1000;
+      box-shadow: 0 0 25px rgb(255, 174, 0);
+    }
+
+    header h1 {
+      font-size: 40px;
+      color: #fdfdfc;
+    }
+
+    nav a {
+      margin-left: 20px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #f5b403;
+    }
+
+    /* HERO */
+    .hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.hero-image img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #fac106;
+  box-shadow: 0 0 25px rgb(255, 174, 0);
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+/* MOBILE */
+@media(max-width: 768px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-image img {
+    width: 200px;
+    height: 200px;
+  }
+}
+
+    .btn {
+      padding: 12px 25px;
+      background: #ffd000;
+      color: #000;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ffbf0e;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 60px 10%;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 30px;
+      color: #ffd900;
+    }
+
+    /* ABOUT */
+    .about {
+      text-align: center;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    /* PROJECTS */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    
+    }
+
+    .project-card {
+      background: rgba(15, 15, 15, 0.05);
+      padding: 20px;
+      border-radius: 15px;
+      transition: 0.3s;
+      box-shadow: 0 0 25px rgb(255, 174, 0);
+    }
+
+    .project-card:hover {
+      transform: translateY(-10px);
+      background: rgba(7, 7, 7, 0.1);
+    }
+
+    #contact {
+  padding: 60px 20px;
+  background: #0d0d0d;
+  color: white;
+  text-align: center;
+}
+
+.contact-container {
+  max-width: 600px;
+  margin: auto;
+}
+
+.social-icons {
+  margin: 20px 0;
+}
+
+.social-icons .icon {
+  display: inline-block;
+  margin: 0 10px;
+  font-size: 22px;
+  color: white;
+  width: 45px;
+  height: 45px;
+  line-height: 45px;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+/* Brand Colors */
+.whatsapp { background: #25D366; }
+.facebook { background: #1877F2; }
+.twitter { background: #1DA1F2; }
+
+/* Hover Effect */
+.icon:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px rgba(255,255,255,0.5);
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form input, form textarea {
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+}
+
+form button {
+  padding: 12px;
+  border: none;
+  background: #00c3ff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #0099cc;
+}
+
+
+    
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.7);
+      margin-top: 40px;
+    }
+
+    footer p {
+      font-size: 14px;
+    }
+
+    /* RESPONSIVE */
+    @media(max-width: 768px) {
+      .hero h2 {
+        font-size: 32px;
+      }
+
+      header {
+        flex-direction: column;
+      }
+
+      nav {
+        margin-top: 10px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Semshak</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  
+  <!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-container">
+    
+    <div class="hero-image">
+      <img src="profile2.png" alt="Semshak">
+    </div>
+
+    <div class="hero-text">
+      <h2>Hi, I'm <span>Semshak Suwa</span></h2>
+      <p>A creative developer building beautiful and modern web experiences.</p> <br><br>
+      <r></r>
+      <a href="https://jeff-gallery.vercel.app" class="btn">View My Work</a>
+    </div>
+
+  </div>
+</section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about">
+      <p>
+        I am a passionate web developer focused on creating clean, user-friendly, and visually appealing websites.
+        I love building modern UI designs and interactive experiences.
+      </p>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Project One</h3>
+        <p>i developed Jeffgallery <br> where you can download image and backround for free.</p>
+      </div>
+      <div class="project-card">
+        <h3>Project Two</h3>
+        <p>A movie site that you can watch movies <br> where you can have fun with family and friends.</p>
+      </div>
+      <div class="project-card">
+        <h3>Project Three</h3>
+        <p> A social media platform for connecting with friends and sharing updates <br> but am still working on it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FONT AWESOME (add inside <head>) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-container">
+
+    <h2>Contact Me</h2>
+
+    <div class="social-icons">
+      <a href="https://wa.me/2438122268429" target="_blank" class="icon whatsapp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+
+      <a href="https://www.facebook.com/share/1E2UeQgVkX/?mibextid=wwXIfr" target="_blank" class="icon facebook">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+
+      <a href="https://twitter.com/@semshakS21853" target="_blank" class="icon twitter">
+        <i class="fab fa-twitter"></i>
+      </a>
+    </div>
+
+    <div class="contact">
+      <form>
+     
+      </form>
+    </div>
+
+  </div>
+</section>
+     
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Semshak Suwa. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
